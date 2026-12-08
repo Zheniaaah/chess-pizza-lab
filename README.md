@@ -40,7 +40,7 @@
 | 4 | Git та командний робочий процес | в роботі | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | 5 | Якість, тестування, CI/CD і реліз | заплановано | – |
 
-Звіти – файли `.docx`, їх можна відкрити в Word або Google Docs.
+Звіти – файли `.docx`, їх можна відкрити в Word або Google Docs. Щоб переглянути звіт без Word: відкрийте файл на GitHub, натисніть «Download raw file», а потім у Google Docs оберіть «Файл → Відкрити → Завантажити».
 
 Правила роботи з репозиторієм (issue, гілки, коміти, PR, версії) – у [CONTRIBUTING.md](CONTRIBUTING.md).
 
